@@ -1,0 +1,12 @@
+# Ignore environment secret files
+.env
+
+# Ignore Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Ignore macOS system noise
+.DS_Store
